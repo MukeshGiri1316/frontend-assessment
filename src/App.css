@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+   /* =========================
+     Base (Dark Neutral)
+  ========================= */
+   --color-bg: oklch(0.07 0.01 260);
+   --color-surface: oklch(0.11 0.01 260);
+   --color-elevated: oklch(0.15 0.01 260);
+
+   /* =========================
+     Text
+  ========================= */
+   --color-text: oklch(0.18 0.01 260);
+   /* primary (almost black) */
+   --color-text-muted: oklch(0.35 0.01 260);
+   /* secondary */
+   --color-text-subtle: oklch(0.5 0.01 260);
+   /* low emphasis */
+
+   /* =========================
+     Borders
+  ========================= */
+   --color-border: oklch(0.22 0.01 260);
+   --color-border-soft: oklch(0.18 0.01 260);
+
+   /* =========================
+     Accent (Exact Lemon)
+  ========================= */
+   --color-accent: #e1fc06;
+   --color-accent-soft: color-mix(in oklab, #e1fc06 70%, white);
+   --color-accent-dim: color-mix(in oklab, #e1fc06 40%, black);
+
+   /* =========================
+     States
+  ========================= */
+   --color-success: oklch(0.7 0.15 145);
+   --color-warning: oklch(0.75 0.15 85);
+   --color-danger: oklch(0.65 0.2 25);
+
+   /* =========================
+     Radius
+  ========================= */
+   --radius-lg: 8px;
+   --radius-xl: 12px;
+
+   /* =========================
+     Shadows
+  ========================= */
+   --shadow-subtle: 0 0 0 1px oklch(1 0 0 / 0.04);
+   --shadow-accent-glow: 0 0 30px #e1fc06;
+}
+
+.container {
+   width: 95%;
+   margin: auto;
+}
+
+body {
+   background-color: #f4f4f4;
+}
+
+* {
+   font-family: "Quicksand", sans-serif;
+}
